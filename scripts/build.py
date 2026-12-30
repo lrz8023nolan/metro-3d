@@ -45,7 +45,7 @@ Vertical-exaggerated metro maps built from open data — single file, works offl
 <div class="grid">
 {cards}
 </div>
-<div class="foot">开源项目 · <a href="{repo_url}">{repo_label}</a> · MIT</div>
+<div class="foot">开源项目 · <a href="{repo_url}">{repo_label}</a> · MITNC-1.0 · three.js MIT</div>
 </body>
 </html>
 """

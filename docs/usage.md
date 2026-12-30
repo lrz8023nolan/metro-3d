@@ -80,5 +80,6 @@ follow that service's terms.
 
 ## 6. Data & licensing
 
-Sources and per-value citations: [data-sources.md](data-sources.md). Code is MIT;
-data keeps upstream licenses (ODbL / CC BY-SA / public domain).
+Sources and per-value citations: [data-sources.md](data-sources.md). Original
+code is MITNC-1.0; three.js remains MIT; data keeps upstream licenses
+(ODbL / CC BY-SA / public domain).
