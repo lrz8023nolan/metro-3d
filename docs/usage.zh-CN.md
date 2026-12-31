@@ -70,4 +70,4 @@ A：一律 WGS-84。若要与国内地图服务的底图叠加，需要先转成
 
 ## 6. 数据与许可
 
-数据来源与逐条引用见 [data-sources.zh-CN.md](data-sources.zh-CN.md)；原创代码为 MITNC-1.0，three.js 仍为 MIT，数据沿用上游许可（ODbL / CC BY-SA / 公有领域）。
+数据来源与逐条引用见 [data-sources.zh-CN.md](data-sources.zh-CN.md)；原创代码为 MITNC-1.1，three.js 仍为 MIT，数据沿用上游许可（ODbL / CC BY-SA / 公有领域）。

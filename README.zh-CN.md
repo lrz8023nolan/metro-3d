@@ -47,7 +47,7 @@ dist/       构建产物：dist/beijing.html、dist/index.html
 docs/       使用说明、数据格式、数据来源、图片
 tests/      数据校验（--city/--all）+ 无头渲染验证（可选城市参数）
 build.cmd   Windows 一键构建并打开
-LICENSE     原创代码与文档的 MITNC-1.0 许可
+LICENSE     原创代码与文档的 MITNC-1.1 许可
 LICENSE-MIT 保留的 MIT 声明（three.js 与此前的 MIT 发布版本）
 ```
 
@@ -71,7 +71,7 @@ LICENSE-MIT 保留的 MIT 声明（three.js 与此前的 MIT 发布版本）
 
 逐条引用、置信度框架与已知注意点见 [docs/data-sources.zh-CN.md](docs/data-sources.zh-CN.md)；北京数据集的完整构建记录见 [docs/data-inventory.zh-CN.md](docs/data-inventory.zh-CN.md)。
 
-**许可**：原创代码（查看器与脚本）与原创文档采用 [MITNC-1.0](LICENSE)。three.js r149 仍为 MIT —— 见 [LICENSE-MIT](LICENSE-MIT) 与 [viewer/vendor/LICENSE](viewer/vendor/LICENSE)。数据集沿用上表各自的上游许可，复用时请保留署名。此次变更前已按 MIT 发布的原创代码副本，仍可继续按 MIT 使用。
+**许可**：原创代码（查看器与脚本）与原创文档采用 [MITNC-1.1](LICENSE)。three.js r149 仍为 MIT —— 见 [LICENSE-MIT](LICENSE-MIT) 与 [viewer/vendor/LICENSE](viewer/vendor/LICENSE)。数据集沿用上表各自的上游许可，复用时请保留署名。已按 MIT 发布的原创代码副本仍可按 MIT 使用；已按 MITNC-1.0 发布的副本仍按 MITNC-1.0 使用。
 
 ## 路线图
 

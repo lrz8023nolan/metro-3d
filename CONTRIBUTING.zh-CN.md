@@ -34,7 +34,7 @@
 
 ## 贡献内容的许可
 
-代码：MITNC-1.0（见 [LICENSE](LICENSE)）。内置的 three.js 仍为 MIT（见 [viewer/vendor/LICENSE](viewer/vendor/LICENSE)）。
+代码：MITNC-1.1（见 [LICENSE](LICENSE)）。内置的 three.js 仍为 MIT（见 [viewer/vendor/LICENSE](viewer/vendor/LICENSE)）。
 数据：提交即视为你确认其可按上游许可（ODbL / CC BY-SA / 公有领域，或你
 明确声明的估算条款）分发，与
 [docs/data-sources.zh-CN.md](docs/data-sources.zh-CN.md) 保持一致。

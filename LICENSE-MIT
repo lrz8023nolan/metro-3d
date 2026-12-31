@@ -9,10 +9,11 @@ It does not replace the repository LICENSE.
    SPDX-License-Identifier: MIT
    Copyright © 2010-2023 three.js authors
 
-2. Original metro-3d code released under MIT before the MITNC-1.0 change
+2. Original metro-3d code released under MIT before the MITNC change
    Copies obtained under MIT remain usable under the MIT License below.
-   New versions of the original metro-3d code and documentation are licensed
-   under MITNC-1.0; see LICENSE.
+   Copies released under MITNC-1.0 remain under MITNC-1.0.
+   Current versions of the original metro-3d code and documentation are
+   licensed under MITNC-1.1; see LICENSE.
 
 -------------------------------------------------------------------------------
 

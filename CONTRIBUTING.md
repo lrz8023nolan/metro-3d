@@ -37,7 +37,7 @@ Thanks for helping make accurate metro depth maps!
 
 ## Licensing of contributions
 
-Code: MITNC-1.0 (see [LICENSE](LICENSE)). Vendored three.js remains MIT (see [viewer/vendor/LICENSE](viewer/vendor/LICENSE)).
+Code: MITNC-1.1 (see [LICENSE](LICENSE)). Vendored three.js remains MIT (see [viewer/vendor/LICENSE](viewer/vendor/LICENSE)).
 Data: by submitting, you confirm it may be distributed under its source
 license (ODbL / CC BY-SA / public domain, or your own clearly stated terms for
 estimates), consistent with [docs/data-sources.md](docs/data-sources.md).

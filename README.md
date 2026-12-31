@@ -49,7 +49,7 @@ dist/       built artifacts: dist/beijing.html, dist/index.html
 docs/       usage guide, schema, data sources, images
 tests/      data validation (--city / --all) + headless render check (optional city argument)
 build.cmd   one-click build + open (Windows)
-LICENSE     MITNC-1.0 for original code and documentation
+LICENSE     MITNC-1.1 for original code and documentation
 LICENSE-MIT retained MIT notices (three.js and prior MIT releases)
 ```
 
@@ -73,7 +73,7 @@ The build derives each line's vertical profile (`track = ground + signed offset`
 
 Per-value citations, confidence framework and known caveats: [docs/data-sources.md](docs/data-sources.md). Full build record of the Beijing dataset (Chinese): [docs/data-inventory.zh-CN.md](docs/data-inventory.zh-CN.md).
 
-**License**: original code (viewer + scripts) and original documentation are [MITNC-1.0](LICENSE). three.js r149 remains MIT — see [LICENSE-MIT](LICENSE-MIT) and [viewer/vendor/LICENSE](viewer/vendor/LICENSE). Datasets keep the upstream licenses above; keep the attribution if you reuse them. Copies of the original code released under MIT before this change remain usable under MIT.
+**License**: original code (viewer + scripts) and original documentation are [MITNC-1.1](LICENSE). three.js r149 remains MIT — see [LICENSE-MIT](LICENSE-MIT) and [viewer/vendor/LICENSE](viewer/vendor/LICENSE). Datasets keep the upstream licenses above; keep the attribution if you reuse them. Copies of the original code released under MIT remain usable under MIT. Copies released under MITNC-1.0 remain under MITNC-1.0.
 
 ## Roadmap
 
